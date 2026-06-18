@@ -6,3 +6,5 @@ Plaintext
 # Replace the placeholder value below with your actual Gemini API key from Google AI Studio
 GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
 GOOGLE_GENAI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+
+run the server by ( works for me ) : uv run adk web app --host 127.0.0.1 --port 8080 --allow_origins="*"
