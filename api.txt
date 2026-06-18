@@ -1,0 +1,8 @@
+Create a .env.example file
+In your shopping-assistant folder, create a new file named .env.example and paste this inside:
+
+Plaintext
+# Gemini API Configuration
+# Replace the placeholder value below with your actual Gemini API key from Google AI Studio
+GEMINI_API_KEY=YOUR_GEMINI_API_KEY_HERE
+GOOGLE_GENAI_API_KEY=YOUR_GEMINI_API_KEY_HERE

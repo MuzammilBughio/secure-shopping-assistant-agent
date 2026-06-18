@@ -1,0 +1,15 @@
+{
+  "hooks": [
+    {
+      "name": "PreToolUse",
+      "description": "Intercepts run_command executions and validates them before allowing execution.",
+      "trigger": {
+        "tool": "run_command"
+      },
+      "action": {
+        "command": "python3 .agents/scripts/validate_tool_call.py",
+        "timeout_seconds": 10
+      }
+    }
+  ]
+}
